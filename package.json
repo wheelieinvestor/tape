@@ -1,0 +1,45 @@
+{
+  "name": "tape-terminal",
+  "version": "2.1.0",
+  "description": "Financial charts for the terminal and chat, with offline HTML and video export.",
+  "license": "MIT",
+  "author": "Dean Ahrens",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wheelieinvestor/tape.git"
+  },
+  "bugs": "https://github.com/wheelieinvestor/tape/issues",
+  "homepage": "https://github.com/wheelieinvestor/tape#readme",
+  "engines": {
+    "bun": ">=1.3.11"
+  },
+  "private": true,
+  "type": "module",
+  "bin": {
+    "tape": "bin/tape"
+  },
+  "scripts": {
+    "start": "bun src/cli.ts",
+    "mcp": "bun --no-env-file src/mcp.ts",
+    "test": "bun test",
+    "check": "tsc --noEmit",
+    "format": "prettier --write src test scripts package.json tsconfig.json README.md CONTRIBUTING.md SECURITY.md docs .github/workflows",
+    "format:check": "prettier --check src test scripts package.json tsconfig.json README.md CONTRIBUTING.md SECURITY.md docs .github/workflows",
+    "demo": "bun --no-env-file scripts/demo.ts",
+    "gallery": "bun --no-env-file scripts/gallery.ts"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "2.6.0",
+    "@types/bun": "^1.5.0",
+    "prettier": "^3.10.3",
+    "typescript": "5.9"
+  },
+  "optionalDependencies": {
+    "@napi-rs/canvas": "^1.2.1"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/ext-apps": "2.2.0",
+    "@modelcontextprotocol/server": "2.6.0",
+    "zod": "4.6.7"
+  }
+}

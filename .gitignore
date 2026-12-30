@@ -1,0 +1,10 @@
+node_modules/
+.env*
+.DS_Store
+.cache/
+.local/
+
+# Local chart exports
+*.mp4
+*.html
+tape-gallery/
