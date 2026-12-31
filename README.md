@@ -86,6 +86,12 @@ Local files, catalog search and the [five replays](docs/sources.md) work offline
 
 Tape has no order placement tools. **Review exports before sharing.** HTML can contain rows beyond the visible page. Chat saves ordinary charts locally and sends results to your client. See [privacy and costs](docs/chat.md#privacy-and-cost) before connecting an account.
 
+### Connect Public.com
+
+New to Public? [Open an account with this referral link](https://public.com/atg).
+
+[Set up the Public API](docs/public.md#set-up) to chart prices, volume and options in the terminal. To ask for the same charts in chat, [connect Tape’s MCP server](docs/chat.md#connect-a-client).
+
 ## Project
 
 [Contributing](CONTRIBUTING.md) · [Report a security issue](SECURITY.md) · [Sources and credits](docs/sources.md) · [MIT license](LICENSE)
