@@ -96,4 +96,6 @@ New to Public? [Open an account with this referral link](https://public.com/atg)
 
 [Contributing](CONTRIBUTING.md) · [Report a security issue](SECURITY.md) · [Sources and credits](docs/sources.md) · [MIT license](LICENSE)
 
-Tape is an independent project by Dean Ahrens. The MIT license covers the software and original documentation. Data providers retain their own terms for access and redistribution. Names and trademarks belong to their respective owners.
+Tape is an independent project. The MIT license covers the software and original documentation. Data providers retain their own terms for access and redistribution. Names and trademarks belong to their respective owners.
+
+**[Wheelie Investor](https://github.com/wheelieinvestor)**
